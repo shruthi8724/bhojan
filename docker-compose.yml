@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: bhojan-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-bhojan}
+      POSTGRES_USER: ${POSTGRES_USER:-bhojan}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bhojan_dev_password}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - bhojan_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-bhojan} -d ${POSTGRES_DB:-bhojan}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  bhojan_pgdata:

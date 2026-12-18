@@ -1,0 +1,49 @@
+{
+  "platform": "BHOJAN — Intelligent Food. Smarter Living.",
+  "assistant": "AMMU",
+  "regional_cuisines": {
+    "Telangana": {
+      "signature_dishes": ["Sarva Pindi", "Tomato Pappu", "Pachi Pulusu", "Baghara Baingan"],
+      "key_ingredients": ["Rice Flour", "Toor Dal", "Peanuts", "Sesame Seeds", "Tamarind", "Garlic", "Curry Leaves"],
+      "flavor_profile": "Earthy, tangy tamarind heat, roasted sesame and peanut crunch, crushed garlic tadka"
+    },
+    "Andhra Pradesh": {
+      "signature_dishes": ["Pesarattu", "Gongura Pappu", "Bendakaya Vepudu", "Gutti Vankaya"],
+      "key_ingredients": ["Green Moong (Whole)", "Gongura (Sorrel Leaves)", "Bhindi (Okra)", "Red Chilli Powder"],
+      "flavor_profile": "Vibrant tang from gongura/tamarind, fiery chilli warmth, crisp tempering"
+    },
+    "Tamil Nadu": {
+      "signature_dishes": ["Ven Pongal", "Drumstick Sambar", "Curd Rice (Thayir Sadam)", "Thakkali Sadam"],
+      "key_ingredients": ["Toor Dal", "Moong Dal", "Sambar Powder", "Drumstick", "Curd", "Mustard Seeds", "Curry Leaves"],
+      "flavor_profile": "Balanced lentil warmth, fragrant curry leaves, asafoetida, tamarind depth"
+    },
+    "Karnataka": {
+      "signature_dishes": ["Bisi Bele Bath", "Ragi Mudde & Tomato Saaru", "Rava Upma", "Akki Roti"],
+      "key_ingredients": ["Ragi Flour", "Sona Masoori Rice", "Toor Dal", "Ghee", "Coconut"],
+      "flavor_profile": "Nutritious millets, warm spice blends, gentle sweetness and ghee finish"
+    },
+    "Kerala": {
+      "signature_dishes": ["Vegetable Avial", "Kadala Curry", "Nadan Egg Roast"],
+      "key_ingredients": ["Coconut (Fresh Grated)", "Black Chickpeas (Kadala)", "Drumstick", "Curry Leaves"],
+      "flavor_profile": "Fresh coconut richness, slow-caramelized shallots/onions, aromatic curry leaves"
+    },
+    "Maharashtra": {
+      "signature_dishes": ["Kanda Poha", "Pithla & Bhakri", "Masala Egg Bhurji"],
+      "key_ingredients": ["Poha (Flattened Rice)", "Besan (Gram Flour)", "Peanuts", "Onion", "Garlic"],
+      "flavor_profile": "Quick everyday nourishment, roasted peanut crunch, turmeric and mustard tempering"
+    },
+    "North Indian": {
+      "signature_dishes": ["Aloo Tamatar Sabzi & Jeera Rice", "Dal Tadka & Jeera Rice", "Palak Paneer & Phulka", "Rajma Chawal"],
+      "key_ingredients": ["Potato", "Tomato", "Paneer", "Wheat Flour (Atta)", "Spinach", "Cumin Seeds", "Garam Masala"],
+      "flavor_profile": "Onion-tomato bhuna base, aromatic cumin and garam masala, whole-wheat rotis and rice"
+    }
+  },
+  "common_substitutions": [
+    {"ingredient": "Paneer", "substitutes": ["Tofu", "Boiled Potatoes"], "note": "Use tofu for dairy-free or vegan dishes"},
+    {"ingredient": "Ghee", "substitutes": ["Cooking Oil", "Cold-pressed Sesame Oil", "Coconut Oil"], "note": "Plant oils make traditional dishes vegan"},
+    {"ingredient": "Tamarind", "substitutes": ["Lemon Juice", "Kokum", "Amchur"], "note": "Adjust tanginess gradually"},
+    {"ingredient": "Peanuts (Groundnuts)", "substitutes": ["Roasted Chana Dal (Dalia)", "Sunflower Seeds"], "note": "Safe nut-free crunch for peanut allergies"},
+    {"ingredient": "Wheat Flour (Atta)", "substitutes": ["Rice Flour", "Jowar Flour", "Ragi Flour"], "note": "Gluten-free Indian flatbread alternatives"}
+  ],
+  "nutrition_reference_disclaimer": "Nutritional values in BHOJAN are derived from IFCT / ICMR-NIN Indian Food Composition reference tables and standard edible-portion assumptions. BHOJAN is not a medical diagnostic tool."
+}
