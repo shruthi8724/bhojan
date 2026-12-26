@@ -73,8 +73,6 @@ BHOJAN/
 
 ## Setup & Execution on Windows (VS Code PowerShell)
 
-Environment files contain local configuration and are intentionally excluded from Git. Before running the app, create your own local files by copying the example files below. Do not commit `.env` files or put real credentials in the examples.
-
 ### Prerequisites
 - **Docker Desktop** (for PostgreSQL + `pgvector` — no manual `psql` installation needed)
 - **Python 3.10+**
